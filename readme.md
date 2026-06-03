@@ -1,4 +1,7 @@
 # MrKraken's String Replacements
+
+## (LOLSPEAK) DIS AR TEH AN LOLSPEAK TRANZLASHUN BASD ON MRKRAKENS ENGLISH ADDISHUNS. LEEF HIM LIEK!
+
 ### (English) Community Translated .ini for **Star Citizen [Build: sc-alpha-4.8.0-hotfix_live_11875683]**
 > [!WARNING]
 > You **will need to check for an update to this file every patch** - I don't recommend using custom strings on PTU as each new build will likely add new strings. I have an automation setup to push new versions live but please keep in mind that I am UK based and PTU builds normally go up very late UK time, so there may be a few hours delay
